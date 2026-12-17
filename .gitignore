@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.secret-santa-store.json
+.secret-santa-store.json.tmp
+CRITIQUE.md
+FEEDBACK.md
+ITERATION_LOG.md
+SCORE_AUDIT.md
+SHELLED.md
+SUBMISSION-COPY.md
